@@ -1,5 +1,3 @@
-## Documentation
-
 ### **cat_colors**
 Categorical colors
 
