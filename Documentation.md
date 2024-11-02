@@ -52,6 +52,23 @@ PALETTES
 | `'tokyo'` | 100x3 | |
 | `'turku'` | 100x3 | |
 
+EXAMPLE
+
+```matlab
+rng(8)
+y1 = movmean(rand([1 100]),15);
+y2 = y1 + movmean(rand([1 100]),15)./2;
+y3 = y2 + movmean(rand([1 100]),15) - 0.2;
+y4 = y1.^2 + movmean(rand([1 100]),15) + 0.6;
+Y = [y1' y2' y3' y4'];
+figure(1)
+plot(Y,'LineWidth',2)
+C = cat_colors('dark');
+colororder(C)
+```
+
+![Categorical colorbar example](https://github.com/weber1158/categorical-colors/blob/main/Images/cat_colors_example.png)
+
 ---
 
 ### **cat_colorbar**
@@ -73,6 +90,20 @@ INPUTS
 OUTPUTS
 * `cb` - [colorbar] Handle to the colorbar object
 
+EXAMPLE
+
+```matlab
+rng(13)
+Y = abs(rand([1 7])*10);
+figure(2)
+barh(1,Y,'grouped')
+yticklabels([]), set(gca,'TickDir','none')
+co=colororder(cat_colors('set3'));
+labels = {'Y1','Y2','Y3','Y4','Y5','Y6','Y7'};
+cb=cat_colorbar(co,labels,false);
+```
+
+![Categorical colorbar example](https://github.com/weber1158/categorical-colors/blob/main/Images/cat_colorbar_example.png)
 
 ## References
 [1] Brewer, C. M. (2004). Colorbrewer2. https://colorbrewer2.org/
