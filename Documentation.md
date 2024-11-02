@@ -1,4 +1,4 @@
-### **cat_colors**
+## **cat_colors**
 Categorical colors
 
 SYNTAX
@@ -21,19 +21,19 @@ PALETTES
 |Name|Size|Reference|
 |---|--:|---|
 | `'accent'` | 8x3 | Brewer (2004) |
-| `'dark2'` | 8x3 | |
+| `'dark'`  | 8x3 | |
 | `'paired'` | 12x3 | |
-| `'pastel1'` | 9x3 | |
+| `'pastel'`  | 9x3 | |
 | `'pastel2'` | 8x3 | |
-| `'set1'` | 9x3 | |
+| `'set'`  | 9x3 | |
 | `'set2'` | 8x3 | |
 | `'set3'` | 12x3 | |
 | | |
 | `'acton'` | 100x3 | Crameri et al. (2020) |
 | `'bamako'` | 100x3 | |
 | `'batlow'` | 100x3 | |
-| `'batlowKS'` | 100x3 | |
-| `'batlowWS'` | 100x3 | |
+| `'batlowK'`  | 100x3 | |
+| `'batlowW'`  | 100x3 | |
 | `'bilbao'` | 100x3 | |
 | `'buda'` | 100x3 | |
 | `'davos'` | 100x3 | |
@@ -46,7 +46,7 @@ PALETTES
 | `'lapaz'` | 100x3 | |
 | `'lipari'` | 100x3 | |
 | `'navia'` | 100x3 | |
-| `'naviaWS'` | 100x3 | |
+| `'naviaW'`  | 100x3 | |
 | `'nuuk'` | 100x3 | |
 | `'oslo'` | 100x3 | |
 | `'tokyo'` | 100x3 | |
@@ -71,7 +71,7 @@ colororder(C)
 
 ---
 
-### **cat_colorbar**
+## **cat_colorbar**
 Categorical colorbar
 
 SYNTAX
