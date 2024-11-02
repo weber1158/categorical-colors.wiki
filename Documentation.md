@@ -18,39 +18,46 @@ OUTPUTS
 
 PALETTES
 
-|Name|Size|Reference|
-|---|--:|---|
-| `'accent'` | 8x3 | Brewer (2004) |
-| `'dark'`  | 8x3 | |
-| `'paired'` | 12x3 | |
-| `'pastel'`  | 9x3 | |
-| `'pastel2'` | 8x3 | |
-| `'set'`  | 9x3 | |
-| `'set2'` | 8x3 | |
-| `'set3'` | 12x3 | |
+|Palette|Size|Reference|
+|:--|--:|:--|
+| 'accent' | 8x3 | Brewer (2004) |
+| 'dark'  | 8x3 | |
+| 'paired' | 12x3 | |
+| 'pastel'  | 9x3 | |
+| 'pastel2' | 8x3 | |
+| 'set'  | 9x3 | |
+| 'set2' | 8x3 | |
+| 'set3' | 12x3 | |
 | | |
-| `'acton'` | 100x3 | Crameri et al. (2020) |
-| `'bamako'` | 100x3 | |
-| `'batlow'` | 100x3 | |
-| `'batlowK'`  | 100x3 | |
-| `'batlowW'`  | 100x3 | |
-| `'bilbao'` | 100x3 | |
-| `'buda'` | 100x3 | |
-| `'davos'` | 100x3 | |
-| `'devon'` | 100x3 | |
-| `'glasgow'` | 100x3 | |
-| `'gray'` | 100x3 | |
-| `'hawaii'` | 100x3 | |
-| `'imola'` | 100x3 | |
-| `'lajolla'` | 100x3 | |
-| `'lapaz'` | 100x3 | |
-| `'lipari'` | 100x3 | |
-| `'navia'` | 100x3 | |
-| `'naviaW'`  | 100x3 | |
-| `'nuuk'` | 100x3 | |
-| `'oslo'` | 100x3 | |
-| `'tokyo'` | 100x3 | |
-| `'turku'` | 100x3 | |
+| 'acton' | 100x3 | Crameri et al. (2020) |
+| 'bamako' | 100x3 | |
+| 'batlow' | 100x3 | |
+| 'batlowK'  | 100x3 | |
+| 'batlowW'  | 100x3 | |
+| 'bilbao' | 100x3 | |
+| 'buda' | 100x3 | |
+| 'davos' | 100x3 | |
+| 'devon' | 100x3 | |
+| 'glasgow' | 100x3 | |
+| 'gray' | 100x3 | |
+| 'hawaii' | 100x3 | |
+| 'imola' | 100x3 | |
+| 'lajolla' | 100x3 | |
+| 'lapaz' | 100x3 | |
+| 'lipari' | 100x3 | |
+| 'navia' | 100x3 | |
+| 'naviaW'  | 100x3 | |
+| 'nuuk' | 100x3 | |
+| 'oslo' | 100x3 | |
+| 'tokyo' | 100x3 | |
+| 'turku' | 100x3 | |
+| | |
+| 'bold' | 10x3 | Liu (2024) |
+| 'colorblind' | 6x3 | |
+| 'prism' | 10x3 | |
+| 'tab'| 10x3 | |
+| 'tab20' | 20x3 | |
+| 'vivid' | 10x3 | |
 
 EXAMPLE
 
