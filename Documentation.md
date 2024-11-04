@@ -117,4 +117,4 @@ cb=cat_colorbar(co,labels,false);
 
 [2] Crameri, F., Shephard, G. E., & Heron, P. J. (2020). The misuse of colour in science communication. *Nature Communications*, 11(1), 5444. https://doi.org/10.1038/s41467-020-19160-7
 
-[3] Zhaoxu Liu / slandarer (2024). 200 colormap. MATLAB Central File Exchange. https://www.mathworks.com/matlabcentral/fileexchange/120088/
+[3] Liu, Z. / slandarer (2024). 200 colormap. MATLAB Central File Exchange. https://www.mathworks.com/matlabcentral/fileexchange/120088/
