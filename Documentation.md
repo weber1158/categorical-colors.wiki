@@ -53,8 +53,8 @@ PALETTES
 | 'turku' | 100x3 | |
 | | |
 | 'bold' | 10x3 | Liu (2024) |
-| 'colorblind' | 6x3 | |
-| 'prism' | 10x3 | |
+| 'colorblind' | 6x3 | Wong (2011) |
+| 'prism' | 10x3 | Liu (2024) |
 | 'tab'| 10x3 | |
 | 'tab20' | 20x3 | |
 | 'vivid' | 10x3 | |
@@ -115,6 +115,8 @@ cb=cat_colorbar(co,labels,false);
 ## References
 [1] Brewer, C. M. (2004). Colorbrewer2. https://colorbrewer2.org/
 
-[2] Crameri, F., Shephard, G. E., & Heron, P. J. (2020). The misuse of colour in science communication. *Nature Communications*, 11(1), 5444. https://doi.org/10.1038/s41467-020-19160-7
+[2] Crameri, F., Shephard, G. E., & Heron, P. J. (2020). The misuse of colour in science communication. *Nature Communications*, *11*(1), 5444. https://doi.org/10.1038/s41467-020-19160-7
 
 [3] Liu, Z. / slandarer (2024). 200 colormap. MATLAB Central File Exchange. https://www.mathworks.com/matlabcentral/fileexchange/120088/
+
+[4] Wong, B. Points of view: Color blindness. *Nat Methods* *8*, 441 (2011). https://doi.org/10.1038/nmeth.1618
