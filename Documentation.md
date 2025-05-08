@@ -53,7 +53,7 @@ PALETTES
 | 'turku' | 100x3 | |
 | | |
 | 'bold' | 10x3 | Liu (2024) |
-| 'colorblind' | 6x3 | Wong (2011) |
+| 'colorblind' | 8x3 | Wong (2011) |
 | 'prism' | 10x3 | Liu (2024) |
 | 'tab'| 10x3 | |
 | 'tab20' | 20x3 | |
